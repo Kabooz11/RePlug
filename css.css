@@ -1,0 +1,53 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #000;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gif {
+    /* تأكد من مسار الصورة الصحيح */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('./img/fe423f30f7b65b287562607820d3ad43.gif') no-repeat center center;
+    background-size: cover;
+    position: relative;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.text {
+    text-align: center;
+    z-index: 10;
+    max-width: 800px;
+    padding: 20px;
+}
+
+.text h1 {
+    font-size: clamp(2rem, 8vw, 4rem); /* حجم مرن حسب الشاشة */
+    font-weight: bold;
+    color: #6f3417;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+.text p {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    min-height: 100px; /* عشان الصفحة متهزش والكلام بيتكتب */
+}
+
+
+
+
+
+#reload{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 25px;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
